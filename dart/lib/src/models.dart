@@ -59,6 +59,7 @@ class SpfvalidatorData {
   String? host;
   bool? hasSpfRecord;
   num? dnsLookupsNum;
+  num? rfcLookupsNum;
   String? spfRecord;
   List<SpfvalidatorDataSpfRecordsListItem>? spfRecordsList;
   List<String>? domainsExtracted;
@@ -70,6 +71,8 @@ class SpfvalidatorData {
   bool? ipPass;
   num? elapsedMs;
   String? allQualifier;
+  String? effectiveAllQualifier;
+  String? allQualifierSource;
   num? riskScore;
   String? riskLevel;
 
@@ -77,6 +80,7 @@ class SpfvalidatorData {
     this.host,
     this.hasSpfRecord,
     this.dnsLookupsNum,
+    this.rfcLookupsNum,
     this.spfRecord,
     this.spfRecordsList,
     this.domainsExtracted,
@@ -88,6 +92,8 @@ class SpfvalidatorData {
     this.ipPass,
     this.elapsedMs,
     this.allQualifier,
+    this.effectiveAllQualifier,
+    this.allQualifierSource,
     this.riskScore,
     this.riskLevel,
   });
@@ -96,6 +102,7 @@ class SpfvalidatorData {
       host: json['host'],
       hasSpfRecord: json['has_spf_record'],
       dnsLookupsNum: json['dns_lookups_num'],
+      rfcLookupsNum: json['rfc_lookups_num'],
       spfRecord: json['spf_record'],
       spfRecordsList: (json['spf_records_list'] as List?)?.map((e) => SpfvalidatorDataSpfRecordsListItem.fromJson(e)).toList(),
       domainsExtracted: (json['domains_extracted'] as List?)?.cast<String>(),
@@ -107,6 +114,8 @@ class SpfvalidatorData {
       ipPass: json['ip_pass'],
       elapsedMs: json['elapsed_ms'],
       allQualifier: json['all_qualifier'],
+      effectiveAllQualifier: json['effective_all_qualifier'],
+      allQualifierSource: json['all_qualifier_source'],
       riskScore: json['risk_score'],
       riskLevel: json['risk_level'],
     );

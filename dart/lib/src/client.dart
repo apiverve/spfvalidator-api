@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/spfvalidator?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [domain] (required) - The domain to validate the SPF record for [format: domain]
+/// * [domain] (required) - The domain to validate the SPF record for. Any DNS name works, including SPF include targets with an underscore label such as _spf.google.com
 class SpfvalidatorClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class SpfvalidatorClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'domain': ValidationRule(type: 'string', required: true, format: 'domain'),
+    'domain': ValidationRule(type: 'string', required: true),
   };
 
   SpfvalidatorClient(this.apiKey, {
