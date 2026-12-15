@@ -11,7 +11,7 @@ namespace APIVerve.API.SPFValidator
     public class SPFValidatorQueryOptions
     {
         /// <summary>
-        /// The domain to validate the SPF record for
+        /// The domain to validate the SPF record for. Any DNS name works, including SPF include targets with an underscore label such as _spf.google.com
         /// </summary>
         [JsonProperty("domain")]
         public string Domain { get; set; }

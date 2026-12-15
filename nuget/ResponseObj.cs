@@ -41,6 +41,9 @@ namespace APIVerve.API.SPFValidator
         [JsonProperty("dns_lookups_num")]
         public long? DnsLookupsNum { get; set; }
 
+        [JsonProperty("rfc_lookups_num")]
+        public long? RfcLookupsNum { get; set; }
+
         [JsonProperty("spf_record")]
         public string SpfRecord { get; set; }
 
@@ -74,6 +77,12 @@ namespace APIVerve.API.SPFValidator
         [JsonProperty("all_qualifier")]
         public string AllQualifier { get; set; }
 
+        [JsonProperty("effective_all_qualifier")]
+        public string EffectiveAllQualifier { get; set; }
+
+        [JsonProperty("all_qualifier_source")]
+        public string AllQualifierSource { get; set; }
+
         [JsonProperty("risk_score")]
         public long? RiskScore { get; set; }
 
@@ -98,7 +107,7 @@ namespace APIVerve.API.SPFValidator
         [JsonProperty("domains", NullValueHandling = NullValueHandling.Ignore)]
         public string[] Domains { get; set; }
 
-        [JsonProperty("authorized_ips", NullValueHandling = NullValueHandling.Ignore)]
+        [JsonProperty("authorized_ips")]
         public AuthorizedIps AuthorizedIps { get; set; }
     }
 
