@@ -24,7 +24,7 @@ class ValidationError(SpfvalidatorAPIClientError):
 class SpfvalidatorAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "domain": {"type": "string", "required": True, "format": "domain"}
+        "domain": {"type": "string", "required": True}
     }
 
     # Format validation patterns
