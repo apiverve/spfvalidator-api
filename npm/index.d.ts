@@ -25,31 +25,34 @@ declare module '@apiverve/spfvalidator' {
 
 
   interface SPFValidatorData {
-      host:             null | string;
-      hasSPFRecord:     boolean | null;
-      dnsLookupsNum:    number | null;
-      spfRecord:        null | string;
-      spfRecordsList:   SPFRecordsList[];
-      domainsExtracted: (null | string)[];
-      authorizedIPS:    { [key: string]: (null | string)[] };
-      issuesFound:      any[];
-      spfValid:         boolean | null;
-      hasIssues:        boolean | null;
-      macrosFound:      boolean | null;
-      ipPass:           boolean | null;
-      elapsedMS:        number | null;
-      allQualifier:     null | string;
-      riskScore:        number | null;
-      riskLevel:        null | string;
+      host:                  null | string;
+      hasSPFRecord:          boolean | null;
+      dnsLookupsNum:         number | null;
+      rfcLookupsNum:         number | null;
+      spfRecord:             null | string;
+      spfRecordsList:        SPFRecordsList[];
+      domainsExtracted:      (null | string)[];
+      authorizedIPS:         { [key: string]: (null | string)[] };
+      issuesFound:           any[];
+      spfValid:              boolean | null;
+      hasIssues:             boolean | null;
+      macrosFound:           boolean | null;
+      ipPass:                boolean | null;
+      elapsedMS:             number | null;
+      allQualifier:          null | string;
+      effectiveAllQualifier: null | string;
+      allQualifierSource:    null | string;
+      riskScore:             number | null;
+      riskLevel:             null | string;
   }
   
   interface SPFRecordsList {
-      origin:         null | string;
-      record:         null | string;
-      charsNum:       number | null;
-      useMacro:       boolean | null;
-      domains?:       (null | string)[];
-      authorizedIPS?: AuthorizedIPS;
+      origin:        null | string;
+      record:        null | string;
+      charsNum:      number | null;
+      useMacro:      boolean | null;
+      domains?:      (null | string)[];
+      authorizedIPS: AuthorizedIPS;
   }
   
   interface AuthorizedIPS {
