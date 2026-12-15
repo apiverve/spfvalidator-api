@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'domain' => ['type' => 'string', 'required' => true, 'format' => 'domain']
+        'domain' => ['type' => 'string', 'required' => true]
     ];
 
     /**
